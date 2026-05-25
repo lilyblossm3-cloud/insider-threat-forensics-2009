@@ -1,4 +1,4 @@
-# 🔍 Insider Threat Forensics Investigation — 2009
+#  Insider Threat Forensics Investigation — 2009
 
 > **Case:** Insider_Threat_01  
 > **Analyst:** Sanchita Rani Roy  
@@ -7,7 +7,7 @@
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 insider-threat-forensics-2009/
@@ -20,7 +20,7 @@ insider-threat-forensics-2009/
 
 ---
 
-## 🧪 Case Summary
+##  Case Summary
 
 This repository documents a digital forensic investigation performed on a USB drive belonging to a suspect in an insider threat case. The evidence was acquired using **FTK Imager** and analyzed using **Autopsy 4.23.1**.
 
@@ -28,7 +28,7 @@ The investigation focused on recovering and analyzing **deleted files** from the
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 
 | Tool | Purpose |
 |------|---------|
@@ -37,7 +37,7 @@ The investigation focused on recovering and analyzing **deleted files** from the
 
 ---
 
-## 🔐 Evidence Integrity (Hash Verification)
+## Evidence Integrity (Hash Verification)
 
 The forensic image was verified using FTK Imager before and after acquisition to confirm the evidence was not tampered with.
 
@@ -45,8 +45,8 @@ The forensic image was verified using FTK Imager before and after acquisition to
 |-----------|-------|
 | **MD5** | `e07f26954b23db1a44dfd28ecd717da9` |
 | **SHA-1** | `5ac072fe65d67a9cc03e8003bdd4d609c1b79f64` |
-| **Verify Result** | ✅ Match — evidence is untampered |
-| **Bad Blocks** | ✅ None found |
+| **Verify Result** | Match — evidence is untampered |
+| **Bad Blocks** | None found |
 | **Image File** | `terry-work-usb-2009-12-11.E01` |
 | **Sector Count** | 4,096,000 |
 
@@ -54,7 +54,7 @@ The forensic image was verified using FTK Imager before and after acquisition to
 
 ---
 
-## 🚨 Key Findings
+## Key Findings
 
 ### 1. Keylogger Detected — CRITICAL
 | Field | Detail |
@@ -77,7 +77,7 @@ A keylogger silently records every keystroke — used to steal passwords and sen
 
 ---
 
-## 📅 Incident Timeline
+##  Incident Timeline
 
 | Date & Time | Event |
 |-------------|-------|
@@ -89,24 +89,24 @@ A keylogger silently records every keystroke — used to steal passwords and sen
 
 ---
 
-## 📄 Report
+##  Report
 
 The full investigation report (with screenshots and analysis) is available in the `4_Report/` folder in both `.docx` and `.pdf` formats.
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This investigation was conducted for **educational/training purposes** as part of a digital forensics course.
 
 The evidence image used in this project is a **publicly available training dataset** from [Digital Corpora](https://digitalcorpora.org/) — a free repository of forensic corpora maintained for research and education. No real individuals were harmed or investigated. All findings are based on a simulated insider threat scenario provided by Digital Corpora.
 
-> 📌 Original case source: **Digital Corpora — Insider Threat scenario**  
-> 🔗 https://digitalcorpora.org/corpora/scenarios/
+>  Original case source: **Digital Corpora — Insider Threat scenario**  
+>  https://digitalcorpora.org/corpora/scenarios/
 
 ---
 
-## 🎓 Learning Outcome
+## Learning Outcome
 
 This project demonstrates:
 - Proper forensic evidence acquisition using FTK Imager
