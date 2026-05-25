@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2026/05/24 17:01:33 (BDT)</CreatedDate>
+  <ModifiedDate>2026/05/24 17:01:36 (BDT)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.23.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.23.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>insider_threat_01_20260524_170133</Name>
+    <DisplayName>Insider_Threat_01</DisplayName>
+    <Number>001</Number>
+    <Examiner>Sanchita</Examiner>
+    <ExaminerPhone/>
+    <ExaminerEmail>lilyblossm3@gmail.com</ExaminerEmail>
+    <CaseNotes/>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>

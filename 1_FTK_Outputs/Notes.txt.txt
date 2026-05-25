@@ -1,0 +1,13 @@
+Name: terry-work-usb-2009-12-11.E01
+Sector count: 4096000
+
+MD5 Hash
+Computed hash: e07f26954b23db1a44dfd28ecd717da9
+Stored verification hash: e07f26954b23db1a44dfd28ecd717da9
+Verify result: Match
+
+SHA1 Hash
+Computed hash: 5ac072fe65d67a9cc03e8003bdd4d609c1b79f64
+
+Bad Blocks List
+Bad block(s) in image: No bad blocks found in image
